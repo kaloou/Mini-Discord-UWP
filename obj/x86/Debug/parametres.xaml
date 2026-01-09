@@ -1,0 +1,41 @@
+﻿<Page
+    x:Class="DiscordUWP.parametres"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:DiscordUWP"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}"
+    NavigationCacheMode="Enabled">
+    
+    <Grid Background= "#323338">
+        
+        <StackPanel x:ConnectionId='2' x:Name="stackp" HorizontalAlignment="Center" Margin="0,200,0,0" BorderBrush="Gray" BorderThickness="2" Width="700">
+            <RelativePanel>
+                <Button x:ConnectionId='6' RelativePanel.AlignTopWithPanel="True" Content="Go Back"                 ></Button>
+            </RelativePanel>
+            <TextBlock Text="Login" FontSize="35" Foreground="White" HorizontalAlignment="Center" Margin="0,20,0,10"></TextBlock>
+           <Button x:ConnectionId='3' x:Name="con"                   Height="40" Content="Se connecter" HorizontalAlignment="Center"></Button>
+
+            <TextBlock Text="Volume" FontSize="35" Foreground="White" HorizontalAlignment="Center" Margin="0,20,0,10"></TextBlock>
+            <Slider x:ConnectionId='4' x:Name="volume" Width="200" ></Slider>
+
+            <TextBlock Text="Theme" FontSize="35" Foreground="White" HorizontalAlignment="Center" Margin="0,20,0,10"></TextBlock>
+            <ComboBox x:ConnectionId='5' x:Name="combobox" Header="Couleur" Width="300"                                  HorizontalAlignment="Center">
+                <x:String>Rouge</x:String>
+                <x:String>Vert</x:String>
+                <x:String>Bleu</x:String>
+                <x:String>Jaune</x:String>
+                <x:String>Rose</x:String>
+
+            </ComboBox>
+
+            <TextBlock Text="Checkbox" FontSize="35" Foreground="White" HorizontalAlignment="Center" Margin="0,20,0,10"></TextBlock>
+            <CheckBox HorizontalAlignment="Center"></CheckBox>
+            
+            
+        </StackPanel>
+    </Grid>
+</Page>
+
